@@ -174,6 +174,7 @@ print('Saved: remote_work_clean.csv, shape =', df.shape)
 3. **`Impact_of_Remote_Work_on_Mental_Health.csv`** — raw dataset.  
 4. **`remote_work_clean.csv`** — cleaned dataset exported for reuse.  
 5. **`Final_Project.ipynb`** — Colab notebook for optional code-based cleaning and export.
+6. **`Final Project.pptx`** — Power Point file used to present.
 
 > Open `Final Project.pbix` for the full interactive dashboard. If needed, run `Final_Project.ipynb` to regenerate `remote_work_clean.csv` from the raw CSV.
 
