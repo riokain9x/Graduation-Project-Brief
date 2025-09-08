@@ -49,12 +49,9 @@ A cross-sectional survey dataset covering modern work experiences: work arrangem
 This project’s dashboard and analysis were built in **Power BI**. The ingestion/cleaning flow was implemented in **Power Query** (inside the `.pbix`) and optionally replicated in Python for reproducibility.
 
 ## 3.1. Typical Cleaning Steps (conceptual)
-1. Import `Impact_of_Remote_Work_on_Mental_Health.csv`  
-2. Standardize labels (trim, lowercase where applicable; keep human-readable labels for visuals)  
-3. Convert 1–5 scales to **Whole number** (numeric)  
-4. Keep explicit *Unknown* levels for categorical columns where the survey left answers blank  
-5. Verify numeric types for `Age`, `Hours_Worked_Per_Week`, `Number_of_Virtual_Meetings`  
-6. Export a clean table as `remote_work_clean.csv` for reproducibility
+1. Import `Impact_of_Remote_Work_on_Mental_Health.csv`    
+2. Keep explicit *Unknown* levels for categorical columns where the survey left answers blank 
+3. Export a clean table as `remote_work_clean.csv` for reproducibility
 
 ## 3.2. Optional Python (Colab) — Recreate the clean CSV
 > Use this notebook to produce `remote_work_clean.csv` if you prefer a code path. The same clean file is used by the PBIX.
